@@ -1,0 +1,113 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+/* Nav Bar Design */
+nav{
+    background-color: #fbc531;
+    padding: 10px 100px;
+    text-align: right;
+}
+nav li{
+    display: inline-block;
+    padding: 0 8px;
+}
+nav li a{
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    display: inline-flex;
+}
+nav button{
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 3px 8px;
+    border-color: black;
+}
+button a{
+    color: #000000;
+}
+.logo{
+    display: inline-flex;
+    float: left;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Content Design */
+#content img{
+    margin-top: 0px;
+    margin-right: 60px;
+    margin-left: 0;
+    height: 75vh;
+    float: right;
+}
+/* Content Buttons */
+
+#content p{
+    margin-top: 80px;
+}
+.txt2{
+    margin-top: 30px;
+    margin-left: 80px;
+    margin-bottom: 0;
+    color: #fbc531;
+    line-height: 1.2;
+}
+#txt{
+    margin-top: 100px;
+    margin-left: 90px;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #fbc531;
+}
+.btnn{
+    margin-top: 40px;
+    margin-left: 140px;
+}
+.btnn a{
+    background-color: #fbc531;
+    color: #000000;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border-style: solid;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.btnnn{
+    margin-top: 40px;
+    margin-left: 70px;
+}
+.btnnn a{
+    background-color: #fbc531;
+    color: #000000;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border-style: solid;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+#botton a:hover{
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    border-radius: 15px;
+    border-color: black;
+}
+nav a:hover{
+    color: #000000;
+}
+footer{
+    background-color: #000000;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+footer p{
+    color: #fff;
+    text-align: center;
+}
+body{
+    background-color: #fff;
+}
